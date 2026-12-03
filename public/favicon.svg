@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bränslena">
+<rect width="64" height="64" rx="14" fill="#C25E2E"/>
+<path d="M32 12 L41 34 L38 46 L32 50 L26 46 L23 34 Z" fill="#FBF7EF"/>
+<path d="M32 26 L36 37 L35 44 L32 46 L29 44 L28 37 Z" fill="#F2C14E"/>
+<rect x="25" y="50" width="14" height="5" rx="2" fill="#3B3B3B"/>
+</svg>
