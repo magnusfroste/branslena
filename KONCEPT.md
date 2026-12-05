@@ -24,5 +24,5 @@
 4. Återkoppling + nytt försök: fel 1 ger ledtråd utan stjärnförlust, fel 2 visar rätt svar med puls.
 5. Ingen inloggning, ingen reklam, inga länkar ut, inga uppgifter om barn.
 6. Korrekt fakta: kol/olja/naturgas är fossila och tar slut; ved/biogas/etanol är förnybara; förbränning kräver syre och ger koldioxid + vatten; koldioxid ökar växthuseffekten; växande träd tar upp koldioxid. `verify.cjs` mot handskrivet facit.
-7. Ljud: 54 mp3 (sv-SE-Sofie), `grep -c speechSynthesis` = 0.
+7. Ljud: 54 mp3 (Malin, ElevenLabs), `grep -c speechSynthesis` = 0.
 8. Kottens hörn tomt i start, spel och slut, tre storlekar.
